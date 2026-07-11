@@ -1,4 +1,4 @@
-const {
+econst {
   Client,
   GatewayIntentBits,
   EmbedBuilder,
@@ -20,8 +20,8 @@ const client = new Client({
   ]
 });
 
-const SUPPORT_ROLE_ID = "1512740714398744617";
-const TICKET_CATEGORY_ID = "1513440204529209375";
+const SUPPORT_ROLE_ID = "1525440910958137395";
+const TICKET_CATEGORY_ID = "1525443571828654100";
 
 const userSelections = new Map();
 const activeClaims = new Map();
